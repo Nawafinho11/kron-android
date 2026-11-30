@@ -1,0 +1,7 @@
+{
+  "appId": "com.kron.app",
+  "appName": "كرون",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "android": { "backgroundColor": "#f3f5f8" }
+}
